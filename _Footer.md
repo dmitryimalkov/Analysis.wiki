@@ -1,3 +1,1 @@
-
-![brb](https://github.com/user-attachments/assets/fe63ac66-cab2-48c2-9c94-1aad1b2c8a5a)
-Probability
+<img width="1200" height="248" alt="logopulse" src="https://github.com/user-attachments/assets/6064d5a4-f0bb-4ec1-b67d-cde700dd29c8" />
